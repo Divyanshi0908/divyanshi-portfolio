@@ -1,0 +1,28 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  letter-spacing: 0.04em;
+  padding: 5px 10px;
+  border-radius: var(--radius-tag);
+  border: 1px solid var(--line-2);
+  color: var(--fg-2);
+  background: transparent;
+  transition:
+    border-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease),
+    background-color var(--dur-fast) var(--ease);
+}
+
+.tag:hover {
+  border-color: var(--brass-lo);
+  color: var(--brass);
+  background: var(--brass-bg);
+}
+
+.highlight {
+  border-color: var(--brass-lo);
+  color: var(--brass);
+  background: var(--brass-bg);
+}

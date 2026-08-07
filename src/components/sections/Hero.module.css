@@ -1,0 +1,102 @@
+.hero {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: calc(60px + var(--s7)) var(--pad-desktop) var(--s6);
+  scroll-margin-top: 72px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+  margin-bottom: var(--s4);
+}
+
+.eyebrowRule {
+  width: 40px;
+  height: 1px;
+  background: var(--brass);
+}
+
+.name {
+  font-size: var(--t-hero);
+  font-weight: 300;
+}
+
+.surname {
+  color: var(--brass);
+  font-style: italic;
+}
+
+.rule {
+  width: 72px;
+  height: 2px;
+  background: var(--brass);
+  margin: var(--s4) 0;
+}
+
+.lede {
+  font-size: var(--t-lede);
+  color: var(--fg-2);
+  max-width: 52ch;
+  margin-bottom: var(--s5);
+}
+
+.lede strong {
+  color: var(--fg);
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  gap: var(--s2);
+  flex-wrap: wrap;
+}
+
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.loadItem {
+  animation: hero-in var(--dur-slow) var(--ease) both;
+}
+
+.eyebrow.loadItem {
+  animation-delay: 0ms;
+}
+
+.name.loadItem {
+  animation-delay: 90ms;
+}
+
+.rule.loadItem {
+  animation-delay: 180ms;
+}
+
+.lede.loadItem {
+  animation-delay: 270ms;
+}
+
+.actions.loadItem {
+  animation-delay: 360ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loadItem {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+}

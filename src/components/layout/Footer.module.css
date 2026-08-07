@@ -1,0 +1,23 @@
+.footer {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--s4) var(--pad-desktop) var(--s5);
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s2);
+  border-top: 1px solid var(--line);
+}
+
+.line {
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  letter-spacing: 0.04em;
+  color: var(--fg-3);
+}
+
+@media (max-width: 640px) {
+  .footer {
+    flex-direction: column;
+    padding: var(--s3) var(--pad-mobile) var(--s5);
+  }
+}

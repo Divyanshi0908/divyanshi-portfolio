@@ -1,0 +1,41 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s1);
+  font-family: var(--font-body);
+  font-size: var(--t-small);
+  font-weight: 500;
+  padding: 13px 26px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  transition:
+    border-color var(--dur-fast) var(--ease),
+    background-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease),
+    transform var(--dur-fast) var(--ease);
+}
+
+.solid {
+  background: var(--fg);
+  color: var(--ink);
+}
+
+.solid:hover,
+.solid:active {
+  background: var(--brass);
+  transform: translateY(-1px);
+}
+
+.outline {
+  background: transparent;
+  color: var(--fg);
+  border-color: var(--line-2);
+}
+
+.outline:hover,
+.outline:active {
+  border-color: var(--brass);
+  background: var(--brass-bg);
+  color: var(--brass);
+  transform: translateY(-1px);
+}

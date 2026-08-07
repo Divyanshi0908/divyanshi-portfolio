@@ -1,0 +1,53 @@
+:root {
+  /* Colour */
+  --ink: #0d0c0b;
+  --panel: #141311;
+  --panel-2: #191714;
+  --line: #26231f;
+  --line-2: #37332d;
+  --fg: #ede7dc;
+  --fg-2: #a79f94;
+  --fg-3: #6f6960;
+  --brass: #c59245;
+  --brass-lo: #7a5a28;
+  --brass-bg: #241c10;
+
+  /* Type */
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-body: 'Instrument Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --t-hero: clamp(46px, 9vw, 92px);
+  --t-h2: clamp(26px, 3.4vw, 34px);
+  --t-h3: clamp(21px, 2.6vw, 26px);
+  --t-lede: clamp(15px, 1.7vw, 17.5px);
+  --t-body: 16px;
+  --t-small: 14.5px;
+  --t-mono: 12px;
+  --t-label: 10.5px;
+
+  /* Space */
+  --s1: 8px;
+  --s2: 16px;
+  --s3: 24px;
+  --s4: 32px;
+  --s5: 48px;
+  --s6: 64px;
+  --s7: 88px;
+  --s8: 120px;
+
+  --content-max: 1080px;
+  --pad-desktop: 28px;
+  --pad-mobile: 20px;
+
+  /* Shape */
+  --radius-card: 14px;
+  --radius-pill: 999px;
+  --radius-tag: 5px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 180ms;
+  --dur-base: 260ms;
+  --dur-slow: 700ms;
+}

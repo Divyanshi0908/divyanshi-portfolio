@@ -1,0 +1,26 @@
+.button {
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line-2);
+  color: var(--fg-2);
+  transition:
+    border-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease),
+    background-color var(--dur-fast) var(--ease);
+}
+
+.button:hover,
+.button:active {
+  border-color: var(--brass);
+  color: var(--brass);
+  background: var(--brass-bg);
+}
+
+.label {
+  display: inline-block;
+  transition: opacity var(--dur-base) var(--ease);
+}

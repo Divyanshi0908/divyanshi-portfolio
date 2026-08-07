@@ -1,0 +1,40 @@
+.rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: var(--s3);
+  padding: var(--s3) 0;
+  border-bottom: 1px solid var(--line);
+  transition: background-color var(--dur-fast) var(--ease);
+}
+
+.rows > .row:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.row:hover {
+  background: var(--panel);
+}
+
+.year {
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+  color: var(--brass);
+  letter-spacing: 0.06em;
+}
+
+.title {
+  font-size: var(--t-small);
+  color: var(--fg);
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.description {
+  font-size: var(--t-small);
+  color: var(--fg-2);
+}
