@@ -5,7 +5,7 @@ export const education: EducationItem[] = [
     period: '2022 — 2026',
     degree: 'B.Tech, Computer Science & Engineering',
     institution: 'Pranveer Singh Institute of Technology, Kanpur',
-    detail: 'AI & ML specialisation · CGPA 8.59 / 10',
+    detail: 'AI & ML specialisation · CGPA 8.6 / 10',
   },
   {
     period: '2020 — 2021',

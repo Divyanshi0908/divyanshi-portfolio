@@ -1,12 +1,5 @@
 import type { Project } from './types'
 
-// TODO(owner): replace these placeholder URLs with the real repo/demo links.
-// Any link whose href still equals a TODO_* constant below is hidden by the
-// Projects section rather than rendered — see components/sections/Projects.tsx.
-export const TODO_SWASTH_CARE_REPO = 'TODO_SWASTH_CARE_REPO_URL'
-export const TODO_BOARDMEET_REPO = 'TODO_BOARDMEET_REPO_URL'
-export const TODO_BOARDMEET_DEMO = 'TODO_BOARDMEET_DEMO_URL'
-
 export const projects: Project[] = [
   {
     id: 'swasth-care',
@@ -21,7 +14,7 @@ export const projects: Project[] = [
       { name: 'JWT' },
       { name: 'Cloudinary' },
     ],
-    links: [{ label: 'GitHub', href: TODO_SWASTH_CARE_REPO }],
+    links: [{ label: 'GitHub', href: 'https://github.com/Divyanshi0908/SwasthCare' }],
   },
   {
     id: 'boardmeet',
@@ -30,8 +23,11 @@ export const projects: Project[] = [
       'Real-time collaborative whiteboard with one-on-one video calling. WebRTC handles the peer connection so media never round-trips a server; Socket.io keeps the canvas synchronised between participants with minimal latency.',
     tags: [{ name: 'React' }, { name: 'WebRTC' }, { name: 'Socket.io' }, { name: 'Node.js' }],
     links: [
-      { label: 'GitHub', href: TODO_BOARDMEET_REPO },
-      { label: 'Live demo', href: TODO_BOARDMEET_DEMO },
+      {
+        label: 'GitHub',
+        href: 'https://github.com/terror-akshat/FOSS-HACK-2025-Team-Elite-Kanpur',
+      },
+      { label: 'Live demo', href: 'https://charming-chebakia-38d373.netlify.app/' },
     ],
   },
 ]

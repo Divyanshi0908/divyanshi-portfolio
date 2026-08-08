@@ -3,7 +3,7 @@ import { profile } from '../../data/profile'
 import { Button } from '../ui/Button'
 import styles from './Hero.module.css'
 
-const EMPHASIZED_PHRASES = ['production systems', 'AI-assisted internal tooling']
+const EMPHASIZED_PHRASES = ['backend systems', 'AI-assisted tooling']
 
 function renderLede(text: string) {
   const pattern = new RegExp(`(${EMPHASIZED_PHRASES.join('|')})`, 'g')

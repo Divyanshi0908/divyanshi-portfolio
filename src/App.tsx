@@ -1,7 +1,6 @@
 import { Nav } from './components/layout/Nav'
 import { Footer } from './components/layout/Footer'
 import { Hero } from './components/sections/Hero'
-import { Stats } from './components/sections/Stats'
 import { Work } from './components/sections/Work'
 import { Projects } from './components/sections/Projects'
 import { Stack } from './components/sections/Stack'
@@ -19,7 +18,6 @@ function App() {
       <Nav />
       <main id="main">
         <Hero />
-        <Stats />
         <Work />
         <Projects />
         <Stack />

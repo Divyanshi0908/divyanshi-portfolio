@@ -49,11 +49,6 @@ export interface Award {
   description: string
 }
 
-export interface StatItem {
-  value: string
-  label: string
-}
-
 export interface Profile {
   firstName: string
   lastName: string
